@@ -2,7 +2,7 @@
 title: "Parsa H. Rafsanjani"
 about:
   template: trestles
-  image: /assets/img/photo.png
+  image: /assets/img/photo.jpg
   links:
     - icon: envelope-at-fill
       text: Email
